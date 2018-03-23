@@ -1,0 +1,8 @@
+Zaleznie od potrzeb mozna poniższy tekst customizowac np 
+o dieselpunk - piasek zamieniamy w piasek bitumiczny z ktorego mozna robic wszystko w tym rope i polimery z ktorego wszystko jest zbudowane, pojazdy sa spallinowe i wszystkie mechanizmy tez
+Wojna nie trwa o zasoby bo tego jest mnostwo, tylko o metody przetwarzania tego zasobu
+Mozna przejsc poziom wyzej na warstwe strategiczna robiac z takiej planety farme piasku bitumicznego = czytaj że tak naprawde nie jest to cykl zycia stworcy tylko …. Jest to globalna farma takich planet gdzie jeszcze ktos wyżej niż my ogarniamy hoduje stworców w taki sposob aby mozna bylo na nich zarabiac harvestując piasek bitumiczny i konwertujac go na rope lub cos innego, to juz spisek do spisku do spisku,
+Innymi słowy stworca to kura, a planeta z piaskiem to jajko, a wszystko jest na wielkiej kurzej fermie, gdzie aktualne frakcje to tylko “bakterie” ktore pozwalaja na przyspieszenie tego procesu. 
+Gracz jest wiec nikim a wszystkim steruje jakas blizej nieokreslona piramida wladców 
+O wampira - ponizej moze byc dodatkowa frakcja ktora bedzie kluczowa w ukonczeniu gry. W pewien sposob sam stwórca opisany we frakcji to jest forma lykana tylko inaczej opisana. Gracz z frakcjami przy to nie świat wampira ;)
+O Sword & sorcery - cóż…. :) moze jakas frakcja palanynów ktorzy honorowo walcza wrecz, jakis zakon krzyzacki ktory oficjalnie biory honoru, wiary i cnoty ksiezniczek a tak naprawde rżnie inne frakcje nic bym nie dodawała do istniejących już magów
