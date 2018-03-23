@@ -6,3 +6,4 @@ Na planecie naturalnie nie występuje woda.
 * Wiatr działa tylko na powierzchni i tak jak w rzeczywistości powoli eroduje struktury z piasku. Generalnie wszystko co zostało uformowane na powierzchni powoli się rozpada niczym pierwiastek promieniotwórczy. 
 * Różne technologie pozwalają na uzyskanie różnego czasu połowicznego rozpadu ale przeważnie jest to około roku. 
 Tylko pod ziemia nie występuje wiatr więc nie ma erozji, nam struktury są wieczne.
+* Eventy w postaci burz piaskowych?
