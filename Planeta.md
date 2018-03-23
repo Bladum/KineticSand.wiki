@@ -1,0 +1,9 @@
+# Planeta
+* Planeta ma średnicę 3000 km (ziemski księżyc) czyli około 124 mld km3 piasku. Ok. 28 mln km2 powierzchni - might be useful at some point
+* Planeta jest pustynna, czyli sam piasek, ale jest on specjalny (patrz piasek kinetyczny). Nie jest to więc prosta kopia Dune raczej coś pomiędzy Minecraftem a Dune.
+Nie ma wody, bo piasek ma właściwości jak woda. Tzn można po nim pływać statkami (sand ship, tego nie było w grach) a także budować z niego całe miasta oraz wszystkie inne obiekty. No ok, ale czy funkcjonowanie czegokolwiek (nawet w świecie fantasy) może być bez wody? - E
+* Nie ma innego lądu na planecie niż piasek, nie ma melanżu, nie ma gruntu ani skał, po prostu ten piasek kinetyczny jest wszędzie, ale w różnych postaciach (naturalna, przetworzona oraz zniszczona). A mi się w tym momencie pojawił przed oczami świat z Przebudzenia Mocy, gdzie mieszkała Rey
+Z lotu ptaka widać tylko piasek, szlaki i lokacje. Potem widać także roślinność oraz zbiorniki wodne oraz uszkodzony piasek (żółty).  
+* W środku planety na głębokości 1400 km jest jądro. Też składa się piasku kinetycznego z tą różnicą że bardzo trudno się go formuje (jest mało elastyczny). Żadna znana technologia ani magia nie pozwala na jego edycje. Dzięki temu tworzy on środek grawitacyjny dla całej reszty piasku które “spada” na niego. Tylko duża ilość wody może spowodować że piasek w jądrze straci swoje właściwości i planeta rozpadnie się, ponieważ piasek nie będzie miał centralnego miejsca gdzie może spadać. 
+* Różnice wysokości na planecie to około 10 km, jednak jest to mocno zmienne z uwagi na wiatr.
+Najgłębszy odwiert to też około 10 km. Na głębszy nigdy nie było potrzeby bo nic poza piaskiem w ziemi nie znaleziono (przynajmniej Ci z góry tak myśla). Frakcja podziemna mieszka poniżej 20 km i tam jest całkowicie bezpieczna. 
